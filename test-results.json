@@ -1,0 +1,82 @@
+[
+  {
+    "name": "360px / desktop / content",
+    "status": "PASS",
+    "observed": "30 карточек; нет горизонтального скролла на 360/768/1200/1440; нижняя полоса и карта есть"
+  },
+  {
+    "name": "empty cart",
+    "status": "PASS",
+    "observed": "Оформление не открывается, ссылка Telegram не создаётся; показана подсказка"
+  },
+  {
+    "name": "20 identical / persistence",
+    "status": "PASS",
+    "observed": "Одна группа: 20 × 310 + 20 × 40 = 7000 ₽, количество и сумма сохранились после reload"
+  },
+  {
+    "name": "order A",
+    "status": "PASS",
+    "observed": "2 × (310+40+30) + 2 × 60 = 880 ₽; текст, добавки, кодирование URL, clipboard совпадают"
+  },
+  {
+    "name": "order B",
+    "status": "PASS",
+    "observed": "3 × (430+40+40) + 2 × 150 + 110 = 1940 ₽; текст, добавки, кодирование URL, clipboard совпадают"
+  },
+  {
+    "name": "order C",
+    "status": "PASS",
+    "observed": "4 × (320+30+0) + 370 + 2 × 120 + 3 × 150 = 2460 ₽; текст, добавки, кодирование URL, clipboard совпадают"
+  },
+  {
+    "name": "required name / delivery without address / switching",
+    "status": "PASS",
+    "observed": "Пробелы в имени и адресе отклонены; доставка без адреса не открывает Telegram; заполненный адрес передан; для самовывоза поле скрыто и не требуется"
+  },
+  {
+    "name": "long comment / quotes / emoji / injection",
+    "status": "PASS",
+    "observed": "Комментарий 7384 символов: кавычки, переносы, эмодзи и <script> сохранены как текст; URL декодируется без потерь; предупреждение о длине показано; clipboard совпадает"
+  },
+  {
+    "name": "clipboard denied fallback",
+    "status": "PASS",
+    "observed": "При отказе Clipboard API сработал execCommand(copy); новый текст в буфере совпал с предпросмотром"
+  },
+  {
+    "name": "clipboard both denied",
+    "status": "PASS",
+    "observed": "Показано честное сообщение, предпросмотр открыт, текст выделен для ручного копирования"
+  },
+  {
+    "name": "360px checkout geometry",
+    "status": "PASS",
+    "observed": "{\"width\":326,\"scroll\":324,\"client\":324}; кнопки доступны при прокрутке диалога"
+  },
+  {
+    "name": "touch target audit",
+    "status": "PASS",
+    "observed": "{\"quantity\":{\"width\":44,\"height\":44},\"addon\":{\"width\":274,\"height\":44}}"
+  },
+  {
+    "name": "adversarial storage merge limit",
+    "status": "PASS",
+    "observed": "Предел количества сохранён"
+  },
+  {
+    "name": "corrupt storage",
+    "status": "PASS",
+    "observed": "6 повреждённых структур дают пустую корзину без ошибки"
+  },
+  {
+    "name": "JS errors",
+    "status": "PASS",
+    "observed": "Ошибок JavaScript не обнаружено"
+  },
+  {
+    "name": "quantity minus and removal",
+    "status": "PASS",
+    "observed": "Меню: 3→2→3; корзина с сыром: 3→2 блюда и 2 добавки, затем добавки 2→1→0, суммы 700/660/620; удаление блюда даёт пустую корзину с подсказкой"
+  }
+]
