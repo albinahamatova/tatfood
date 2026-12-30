@@ -5,7 +5,7 @@ window.TATFOOD_MENU = [
     "name": "Классическая",
     "description": "Курица с гриля, свежие овощи и наш чесночный соус в тонком лаваше.",
     "price": 310,
-    "image": "images/shawarma-photos.png",
+    "image": "images/shawarma-photos.jpg?v=5",
     "category": "shawarma",
     "isAddon": false,
     "photoCell": 0
@@ -15,7 +15,7 @@ window.TATFOOD_MENU = [
     "name": "Острая",
     "description": "Курица, халапеньо, сочные томаты и огненный соус чили.",
     "price": 330,
-    "image": "images/shawarma-photos.png",
+    "image": "images/shawarma-photos.jpg?v=5",
     "category": "shawarma",
     "isAddon": false,
     "photoCell": 1,
@@ -26,7 +26,7 @@ window.TATFOOD_MENU = [
     "name": "Грибная",
     "description": "Курица, обжаренные шампиньоны, капуста и сливочный соус.",
     "price": 350,
-    "image": "images/shawarma-photos.png",
+    "image": "images/shawarma-photos.jpg?v=5",
     "category": "shawarma",
     "isAddon": false,
     "photoCell": 2
@@ -36,7 +36,7 @@ window.TATFOOD_MENU = [
     "name": "Сырная",
     "description": "Курица, тянущийся сыр, хрустящие овощи и нежный сырный соус.",
     "price": 360,
-    "image": "images/shawarma-photos.png",
+    "image": "images/shawarma-photos.jpg?v=5",
     "category": "shawarma",
     "isAddon": false,
     "photoCell": 3
@@ -46,7 +46,7 @@ window.TATFOOD_MENU = [
     "name": "Фирменная TatFood",
     "description": "Говядина с гриля, печёный перец, маринованный лук и дымный соус.",
     "price": 400,
-    "image": "images/shawarma-photos.png",
+    "image": "images/shawarma-photos.jpg?v=5",
     "category": "shawarma",
     "isAddon": false,
     "photoCell": 4,
@@ -60,7 +60,7 @@ window.TATFOOD_MENU = [
     "category": "shawarma",
     "isAddon": false,
     "badge": "БЕЗ МЯСА",
-    "image": "images/shawarma-photos.png",
+    "image": "images/shawarma-photos.jpg?v=5",
     "photoCell": 5
   },
   {
@@ -68,7 +68,7 @@ window.TATFOOD_MENU = [
     "name": "Курица и грибы",
     "description": "Золотистое тесто, курица, шампиньоны, моцарелла и сливочный соус.",
     "price": 350,
-    "image": "images/pizza-photos.png",
+    "image": "images/pizza-photos.jpg?v=5",
     "category": "pizza",
     "isAddon": false,
     "photoCell": 0
@@ -78,7 +78,7 @@ window.TATFOOD_MENU = [
     "name": "Мясная",
     "description": "Говядина, курица, томатный соус и моцарелла под румяной корочкой.",
     "price": 430,
-    "image": "images/pizza-photos.png",
+    "image": "images/pizza-photos.jpg?v=5",
     "category": "pizza",
     "isAddon": false,
     "photoCell": 1
@@ -88,7 +88,7 @@ window.TATFOOD_MENU = [
     "name": "Три сыра",
     "description": "Моцарелла, сулугуни и чеддер в мягком тесте со сливочным соусом.",
     "price": 370,
-    "image": "images/pizza-photos.png",
+    "image": "images/pizza-photos.jpg?v=5",
     "category": "pizza",
     "isAddon": false,
     "photoCell": 2
@@ -98,7 +98,7 @@ window.TATFOOD_MENU = [
     "name": "Огонь внутри",
     "description": "Курица, острый перец, халапеньо, моцарелла и томатный соус.",
     "price": 390,
-    "image": "images/pizza-photos.png",
+    "image": "images/pizza-photos.jpg?v=5",
     "category": "pizza",
     "isAddon": false,
     "photoCell": 3,
@@ -112,7 +112,7 @@ window.TATFOOD_MENU = [
     "category": "pizza",
     "isAddon": false,
     "badge": "НОВИНКА",
-    "image": "images/pizza-photos.png",
+    "image": "images/pizza-photos.jpg?v=5",
     "photoCell": 4
   },
   {
@@ -123,7 +123,7 @@ window.TATFOOD_MENU = [
     "category": "pizza",
     "isAddon": false,
     "badge": "БЕЗ МЯСА",
-    "image": "images/pizza-photos.png",
+    "image": "images/pizza-photos.jpg?v=5",
     "photoCell": 5
   },
   {
@@ -131,7 +131,7 @@ window.TATFOOD_MENU = [
     "name": "Эчпочмак",
     "description": "Татарский треугольник с говядиной, картофелем и луком.",
     "price": 110,
-    "image": "images/pastry-photos.png",
+    "image": "images/pastry-photos.jpg?v=5",
     "category": "pastry",
     "isAddon": false,
     "photoCell": 0
@@ -141,7 +141,7 @@ window.TATFOOD_MENU = [
     "name": "Элеш",
     "description": "Сытный круглый пирог с курицей, картофелем и ароматным бульоном.",
     "price": 150,
-    "image": "images/pastry-photos.png",
+    "image": "images/pastry-photos.jpg?v=5",
     "category": "pastry",
     "isAddon": false,
     "photoCell": 1
@@ -151,7 +151,7 @@ window.TATFOOD_MENU = [
     "name": "Кыстыбый",
     "description": "Тонкая лепёшка с нежным картофельным пюре и сливочным маслом.",
     "price": 90,
-    "image": "images/pastry-photos.png",
+    "image": "images/pastry-photos.jpg?v=5",
     "category": "pastry",
     "isAddon": false,
     "photoCell": 2
@@ -161,7 +161,7 @@ window.TATFOOD_MENU = [
     "name": "Самса",
     "description": "Слоёное тесто, рубленая говядина, лук и щепотка зиры.",
     "price": 120,
-    "image": "images/pastry-photos.png",
+    "image": "images/pastry-photos.jpg?v=5",
     "category": "pastry",
     "isAddon": false,
     "photoCell": 3
@@ -173,7 +173,7 @@ window.TATFOOD_MENU = [
     "price": 140,
     "category": "pastry",
     "isAddon": false,
-    "image": "images/pastry-photos.png",
+    "image": "images/pastry-photos.jpg?v=5",
     "photoCell": 4
   },
   {
@@ -184,7 +184,7 @@ window.TATFOOD_MENU = [
     "category": "pastry",
     "isAddon": false,
     "badge": "К ЧАЮ",
-    "image": "images/pastry-photos.png",
+    "image": "images/pastry-photos.jpg?v=5",
     "photoCell": 5
   },
   {
@@ -192,7 +192,7 @@ window.TATFOOD_MENU = [
     "name": "Американо",
     "description": "Свежий чёрный кофе с мягким ароматом обжаренного зерна. 250 мл.",
     "price": 120,
-    "image": "images/drinks-photos.png",
+    "image": "images/drinks-photos.jpg?v=5",
     "category": "drinks",
     "isAddon": false,
     "photoCell": 0
@@ -202,7 +202,7 @@ window.TATFOOD_MENU = [
     "name": "Чёрный чай",
     "description": "Крепкий листовой чай. Хорош сам по себе и с горячим эчпочмаком. 300 мл.",
     "price": 60,
-    "image": "images/drinks-photos.png",
+    "image": "images/drinks-photos.jpg?v=5",
     "category": "drinks",
     "isAddon": false,
     "photoCell": 1
@@ -212,7 +212,7 @@ window.TATFOOD_MENU = [
     "name": "Клюквенный морс",
     "description": "Ягодная кислинка и лёгкая сладость. Подаём охлаждённым. 300 мл.",
     "price": 110,
-    "image": "images/drinks-photos.png",
+    "image": "images/drinks-photos.jpg?v=5",
     "category": "drinks",
     "isAddon": false,
     "photoCell": 2
@@ -222,7 +222,7 @@ window.TATFOOD_MENU = [
     "name": "Яблочный сок",
     "description": "Освежающий яблочный сок без мякоти. 200 мл.",
     "price": 90,
-    "image": "images/drinks-photos.png",
+    "image": "images/drinks-photos.jpg?v=5",
     "category": "drinks",
     "isAddon": false,
     "photoCell": 3
@@ -232,7 +232,7 @@ window.TATFOOD_MENU = [
     "name": "Питьевая вода",
     "description": "Негазированная вода, чтобы освежиться после острого. 500 мл.",
     "price": 60,
-    "image": "images/drinks-photos.png",
+    "image": "images/drinks-photos.jpg?v=5",
     "category": "drinks",
     "isAddon": false,
     "photoCell": 4
@@ -244,7 +244,7 @@ window.TATFOOD_MENU = [
     "price": 150,
     "category": "drinks",
     "isAddon": false,
-    "image": "images/drinks-photos.png",
+    "image": "images/drinks-photos.jpg?v=5",
     "photoCell": 5
   },
   {
@@ -252,7 +252,7 @@ window.TATFOOD_MENU = [
     "name": "Ещё сыра",
     "description": "Порция тянущегося сыра для любимого блюда.",
     "price": 40,
-    "image": "images/addons-photos.png",
+    "image": "images/addons-photos.jpg?v=5",
     "category": "addons",
     "isAddon": true,
     "addonFor": "both",
@@ -263,7 +263,7 @@ window.TATFOOD_MENU = [
     "name": "Чили",
     "description": "Острый соус для тех, кто любит погорячее.",
     "price": 30,
-    "image": "images/addons-photos.png",
+    "image": "images/addons-photos.jpg?v=5",
     "category": "addons",
     "isAddon": true,
     "addonFor": "both",
@@ -274,7 +274,7 @@ window.TATFOOD_MENU = [
     "name": "Без лука",
     "description": "Приготовим выбранную шаурму без лука.",
     "price": 0,
-    "image": "images/addons-photos.png",
+    "image": "images/addons-photos.jpg?v=5",
     "category": "addons",
     "isAddon": true,
     "addonFor": "shawarma",
@@ -285,7 +285,7 @@ window.TATFOOD_MENU = [
     "name": "Двойное мясо",
     "description": "Дополнительная порция мяса в шаурме.",
     "price": 80,
-    "image": "images/addons-photos.png",
+    "image": "images/addons-photos.jpg?v=5",
     "category": "addons",
     "isAddon": true,
     "addonFor": "shawarma",
@@ -296,7 +296,7 @@ window.TATFOOD_MENU = [
     "name": "Чесночный соус",
     "description": "Дополнительная порция нашего соуса отдельно.",
     "price": 30,
-    "image": "images/addons-photos.png",
+    "image": "images/addons-photos.jpg?v=5",
     "category": "addons",
     "isAddon": true,
     "addonFor": "both",
@@ -307,7 +307,7 @@ window.TATFOOD_MENU = [
     "name": "Халапеньо",
     "description": "Колечки маринованного перца для закрытой пиццы.",
     "price": 40,
-    "image": "images/addons-photos.png",
+    "image": "images/addons-photos.jpg?v=5",
     "category": "addons",
     "isAddon": true,
     "addonFor": "pizza",
